@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY = "3:14 AM outage: production down, payments paused safely. Screens at 1%, sunglasses on for light mode, isolating deploy #84; update 3:30."
+ENTRY = "3:14 AM outage: production down since 2:41. I watched the graph hoping it was lying; it wasn't. Payments safe, rolling back, update 3:30."
 OUTPUT_PATH = Path("/output/entry.txt")
 
 

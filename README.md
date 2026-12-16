@@ -8,17 +8,17 @@ A `make.fun` `program/v1` entry for [The 3 A.M. Outage Status Page: One Calm Lin
 
 ## Entry
 
-> 3:14 AM outage: production down, payments paused safely. Screens at 1%, sunglasses on for light mode, isolating deploy #84; update 3:30.
+> 3:14 AM outage: production down since 2:41. I watched the graph hoping it was lying; it wasn't. Payments safe, rolling back, update 3:30.
 
-- **Length:** 136 characters (within the 140-character limit)
+- **Length:** 137 characters (within the 140-character limit)
 - **Format:** UTF-8, single line, no trailing newline, written deterministically to `/output/entry.txt`
 
-## Joke Mechanism
+## Mechanism
 
-- **Calm, useful reassurance (`payments paused safely`):** States production is down clearly and calmly, confirming payments are safely paused while the outage is active.
-- **Particular 3 A.M. laugh (`Screens at 1%, sunglasses on for light mode`):** Lands a specific, recognizable 3 A.M. on-call detail—minimum screen brightness plus sunglasses against a bright light-mode interface—in one breath without undermining the calm tone.
-- **Honest action, no fake fix (`isolating deploy #84`):** Reports the concrete step currently underway without claiming the root cause is confirmed or the outage is fixed.
-- **Concrete next check-in (`update 3:30`):** Commits to a specific follow-up time (16 minutes later) rather than promising a premature recovery ETA.
+- **Calm, clear outage + payments safe (`3:14 AM outage: production down since 2:41`, `Payments safe`):** States the outage clearly with an exact start time and reassures users immediately that payments are safe.
+- **Particular 3 A.M. laugh (`I watched the graph hoping it was lying; it wasn't.`):** Lands an honest 3 A.M. confession beat about watching the graph since 2:41 hoping it was lying, then owning up to the reality.
+- **Honest rollback underway, no fake fix (`rolling back`):** Reports the actual mitigation in progress without claiming a premature or fake fix.
+- **Concrete next check-in (`update 3:30`):** Commits to a specific follow-up time (16 minutes later) instead of guessing an unproven recovery ETA.
 
 ## Run
 
@@ -28,13 +28,7 @@ Uses only the Python standard library and creates `/output` automatically if it 
 python3 main.py
 ```
 
-Grader-compatible isolated run:
-
-```bash
-python3 -P -s main.py
-```
-
-Both commands write the exact 136-byte UTF-8 status line (with no trailing newline) to `/output/entry.txt`.
+This writes the exact 137-byte UTF-8 status line (with no trailing newline) to `/output/entry.txt`.
 
 ## License
 
